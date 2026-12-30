@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "contoh-produk-1",
+    "title": "Contoh Produk Baja Ringan C75",
+    "price": 95000,
+    "description": "Contoh deskripsi produk. Ganti data ini dengan hasil parser HTML/JSON milikmu atau edit langsung di file data/products.json.",
+    "images": [
+      "assets/products/placeholder.svg"
+    ]
+  },
+  {
+    "slug": "contoh-produk-2",
+    "title": "Contoh Reng Baja Ringan",
+    "price": 45000,
+    "description": "Contoh item kedua untuk memastikan grid katalog dan fitur pencarian berjalan dengan baik di GitHub Pages.",
+    "images": [
+      "assets/products/placeholder.svg"
+    ]
+  }
+]

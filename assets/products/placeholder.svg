@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#e5e7eb"/>
+  <rect x="280" y="190" width="240" height="180" rx="16" fill="#cbd5e1"/>
+  <circle cx="350" cy="255" r="24" fill="#94a3b8"/>
+  <path d="M290 350 L370 280 L430 330 L470 295 L510 350 Z" fill="#94a3b8"/>
+  <text x="400" y="425" font-family="system-ui, sans-serif" font-size="24" fill="#475569" text-anchor="middle">Placeholder Gambar Produk</text>
+</svg>

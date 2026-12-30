@@ -1,8 +1,0 @@
-repo-website/
-├── assets/
-│   └── products/
-│       ├── jaring-pengaman-1.jpg
-│       └── jaring-pengaman-2.jpg
-├── data/
-│   └── products.json
-└── index.html
